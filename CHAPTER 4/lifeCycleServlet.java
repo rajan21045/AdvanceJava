@@ -1,8 +1,9 @@
 import java.io.*;
 import javax.servlet.*;
 import javax.servlet.http.*;
+
 public class lifeCycleServlet extends HttpServlet {
-    public void init(){
+    public void init() {
         System.out.println("Servlet is being initialized");
     }
 
@@ -11,7 +12,8 @@ public class lifeCycleServlet extends HttpServlet {
         PrintWriter out = res.getWriter();
         out.println("<h1>Servlet is in service method</h1>");
     }
-    public void destroy(){
+
+    public void destroy() {
         System.out.println("Servlet is being destroyed");
     }
 }
